@@ -6,6 +6,7 @@
   const GARLAND_ID = "pt-program-garland";
 
   const PRODUCTS = {
+    "sales-manager": {title:{ru:"Продажник",en:"Sales Manager"},icon:"/SalesManager/assets/app-icon.ico",url:{ru:"/SalesManager/?lang=ru",en:"/SalesManager/?lang=en"}},
     "kdm-planner": {title:{ru:"Планировщик КДМ",en:"Board Machine Planner"},icon:"/KDMPlanner/assets/app-icon.png",url:{ru:"/KDMPlanner/?lang=ru",en:"/KDMPlanner/?lang=en"}},
     "rotary-machine": {title:{ru:"Ротационный станок",en:"Rotary Machine"},icon:"/RotaryMachine/assets/icon.png",url:{ru:"/RotaryMachine/?lang=ru",en:"/RotaryMachine/?lang=en"}},
     gratings: {title:{ru:"Самосборные решётки",en:"Self-assembly Dividers"},icon:"/gratings/assets/app-icon.png",url:{ru:"/gratings/",en:"/gratings/?lang=en"}},
@@ -98,6 +99,7 @@
 
   // BEGIN GENERATED PROGRAM ORDER
   const GLOBAL_PROGRAM_ORDER = [
+    "sales-manager",
     "boxpalletizer",
     "boxpricecalculator",
     "optcutting",
@@ -126,6 +128,7 @@
   // END GENERATED PROGRAM ORDER
 
   const ROUTES = {
+    salesmanager: "sales-manager",
     kdmplanner: "kdm-planner",
     rotarymachine: "rotary-machine",
     gratings: "gratings",
@@ -153,6 +156,7 @@
   };
 
   const PLACEMENT = {
+    "sales-manager": {selector:".hero-banner",last:false},
     "kdm-planner": {selector:"#top.hero-banner",last:false},
     "rotary-machine": {selector:"#top.hero-banner",last:false},
     gratings: {selector:".hero-banner",last:true},
@@ -268,7 +272,7 @@
       const icon = document.createElement("img");
       icon.className = "pt-program-garland-icon";
       const iconPath = isConsumerPro && id === "gratings" ? "/gratings/assets/pro-icon.png" : isConsumerPro && id === "boxpricecalculator" ? "/assets/icons/boxprice-pro.png" : isConsumerBusiness && id === "boxpalletizer" ? "/assets/icons/palletizer-pro.png" : isConsumerBusiness && id === "optpacker" ? "/assets/icons/fasovshik-pro.png" : isProBundle && id === "boxpalletizer" ? "/assets/icons/palletizer-pro.png" : isProBundle && id === "knifemeter" ? "/knifemeter/assets/app-icon-pro.png" : isProBundle && id === "gratings" ? "/gratings/assets/pro-icon.png" : isBusinessBundle && id === "boxpricecalculator" ? "/assets/icons/boxprice-pro.png" : isBusinessBundle && id === "gofrotechcard" ? "/assets/icons/techcard-pro.png" : product.icon;
-      icon.src = (document.documentElement.dataset.programId === "kdm-planner" ? BASE : (["gratings", "composer", "rollslitter", "knifemeter"].includes(id) ? window.location.origin : BASE)) + iconPath;
+      icon.src = (document.documentElement.dataset.programId === "kdm-planner" ? BASE : (["sales-manager", "gratings", "composer", "rollslitter", "knifemeter"].includes(id) ? window.location.origin : BASE)) + iconPath;
       icon.alt = "";
       icon.width = (featuredIds.includes(id) || id === currentId) ? 72 : 48;
       icon.height = (featuredIds.includes(id) || id === currentId) ? 72 : 48;

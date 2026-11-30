@@ -37,3 +37,5 @@ https://governorv.github.io/RotaryMachine/
 
 https://governorv.github.io/KDMPlanner/
 https://governorv.github.io/KDMPlanner/?lang=en
+
+https://governorv.github.io/SalesManager/
