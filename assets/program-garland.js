@@ -99,9 +99,9 @@
 
   // BEGIN GENERATED PROGRAM ORDER
   const GLOBAL_PROGRAM_ORDER = [
-    "sales-manager",
     "boxpalletizer",
     "boxpricecalculator",
+    "sales-manager",
     "optcutting",
     "rotary-machine",
     "truckloader",

@@ -14,18 +14,6 @@
   },
   {
     "title": {
-      "ru": "Продажник",
-      "en": "Sales Manager"
-    },
-    "icon": "/SalesManager/assets/app-icon.ico",
-    "url": {
-      "ru": "/SalesManager/?lang=ru",
-      "en": "/SalesManager/?lang=en"
-    },
-    "id": "sales-manager"
-  },
-  {
-    "title": {
       "ru": "Паллетировщик",
       "en": "Box Palletizer"
     },
@@ -47,6 +35,18 @@
       "en": "https://governorv.github.io/BoxPriceCalculator/#en"
     },
     "id": "boxpricecalculator"
+  },
+  {
+    "title": {
+      "ru": "Продажник",
+      "en": "Sales Manager"
+    },
+    "icon": "/SalesManager/assets/app-icon.ico",
+    "url": {
+      "ru": "/SalesManager/?lang=ru",
+      "en": "/SalesManager/?lang=en"
+    },
+    "id": "sales-manager"
   },
   {
     "title": {

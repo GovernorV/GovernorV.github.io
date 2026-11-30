@@ -1,7 +1,7 @@
 [
-  "sales-manager",
   "boxpalletizer",
   "boxpricecalculator",
+  "sales-manager",
   "optcutting",
   "rotary-machine",
   "truckloader",
