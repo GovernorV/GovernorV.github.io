@@ -6,6 +6,7 @@ function applyLanguage(value){language=value==='en'?'en':'ru';root.lang=language
  document.querySelectorAll('[data-ru][data-en]').forEach(n=>n.textContent=n.dataset[language]);
  document.querySelectorAll('[data-language]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.language===language)));
  const hero=document.getElementById('hero-image');hero.src=`assets/hero-${language}.png`;hero.alt=meta[language].alt;
+ document.querySelectorAll('[data-href-ru][data-href-en]').forEach(n=>n.href=n.dataset[language==='ru'?'hrefRu':'hrefEn']);
  document.querySelectorAll('[data-src-ru]').forEach(n=>n.src=n.dataset[language==='ru'?'srcRu':'srcEn']);
  document.querySelectorAll('[data-image]').forEach(n=>n.src=`assets/${n.dataset.image}-${language}.webp`);
  document.querySelectorAll('[data-related-image]').forEach(n=>n.src=`assets/related-${n.dataset.relatedImage}-${language}.webp`);
