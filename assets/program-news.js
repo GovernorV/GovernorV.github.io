@@ -227,6 +227,297 @@
     ]
   }
 };
+  const PRICE_PLANS = {
+  "boxpalletizer": {
+    "title": {
+      "ru": "Паллетировщик",
+      "en": "Box Palletizer"
+    },
+    "path": "BoxPalletizer/",
+    "prices": [
+      {
+        "edition": "Standard",
+        "rub": 69900
+      },
+      {
+        "edition": "PRO",
+        "rub": 99900
+      }
+    ]
+  },
+  "optcutting": {
+    "title": {
+      "ru": "Раскройщик",
+      "en": "OptCutting"
+    },
+    "path": "OptCutting/",
+    "prices": [
+      {
+        "edition": "",
+        "rub": 119000
+      }
+    ]
+  },
+  "optpacker": {
+    "title": {
+      "ru": "Фасовщик",
+      "en": "Box Packing Optimizer"
+    },
+    "path": "OptPacker/",
+    "prices": [
+      {
+        "edition": "Standard",
+        "rub": 79900
+      },
+      {
+        "edition": "PRO",
+        "rub": 119000
+      }
+    ]
+  },
+  "unificator": {
+    "title": {
+      "ru": "Унификатор гофроящиков",
+      "en": "Corrugated Box Unifier"
+    },
+    "path": "Unificator/",
+    "prices": [
+      {
+        "edition": "",
+        "rub": 169000
+      }
+    ]
+  },
+  "gofrotechcard": {
+    "title": {
+      "ru": "ГофроТехКарта",
+      "en": "Corrugated Box Tech Card"
+    },
+    "path": "GofroTechCard/",
+    "prices": [
+      {
+        "edition": "Standard",
+        "rub": 119000
+      },
+      {
+        "edition": "PRO",
+        "rub": 149000
+      }
+    ]
+  },
+  "boxpricecalculator": {
+    "title": {
+      "ru": "Калькулятор гофроящиков",
+      "en": "Box Price Calculator"
+    },
+    "path": "BoxPriceCalculator/",
+    "prices": [
+      {
+        "edition": "Standard",
+        "rub": 69900
+      }
+    ]
+  },
+  "bottleoptimizer": {
+    "title": {
+      "ru": "Проектировщик бутылок",
+      "en": "Bottle Optimizer"
+    },
+    "path": "BottleOptimizer/",
+    "prices": [
+      {
+        "edition": "Standard",
+        "rub": 79900
+      },
+      {
+        "edition": "PRO",
+        "rub": 119000
+      }
+    ]
+  },
+  "truckloader-site": {
+    "title": {
+      "ru": "TruckLoader",
+      "en": "TruckLoader"
+    },
+    "path": "truckloader-site/",
+    "prices": [
+      {
+        "edition": "",
+        "rub": 79900
+      }
+    ]
+  },
+  "rollslitter": {
+    "title": {
+      "ru": "Раскройщик рулонов",
+      "en": "Roll Slitter"
+    },
+    "path": "rollslitter/",
+    "prices": [
+      {
+        "edition": "",
+        "rub": 79900
+      }
+    ]
+  },
+  "packsizer": {
+    "title": {
+      "ru": "Развесчик",
+      "en": "PackSizer"
+    },
+    "path": "PackSizer/",
+    "prices": [
+      {
+        "edition": "",
+        "rub": 44900
+      }
+    ]
+  },
+  "palletizer-site": {
+    "title": {
+      "ru": "Паллетировщик плит",
+      "en": "Sheet Palletizer"
+    },
+    "path": "palletizer-site/",
+    "prices": [
+      {
+        "edition": "",
+        "rub": 39900
+      }
+    ]
+  },
+  "boxtypes": {
+    "title": {
+      "ru": "Конструктор типов ящиков",
+      "en": "Box Type Designer"
+    },
+    "path": "BoxTypes/",
+    "prices": [
+      {
+        "edition": "",
+        "rub": 44900
+      }
+    ]
+  },
+  "standards": {
+    "title": {
+      "ru": "Справочник ГОСТов",
+      "en": "GOST Standards Guide"
+    },
+    "path": "Standards/",
+    "prices": [
+      {
+        "edition": "",
+        "rub": 11900
+      }
+    ]
+  },
+  "gost": {
+    "title": {
+      "ru": "Расчёт нагрузки по ГОСТ",
+      "en": "GOST Load Calculator"
+    },
+    "path": "gost/",
+    "prices": [
+      {
+        "edition": "",
+        "rub": 11900
+      }
+    ]
+  },
+  "gostbundle": {
+    "title": {
+      "ru": "Комплект «ГОСТы»",
+      "en": "GOST Bundle"
+    },
+    "path": "GOSTBundle/",
+    "prices": [
+      {
+        "edition": "",
+        "rub": 19900
+      }
+    ]
+  },
+  "start": {
+    "title": {
+      "ru": "Производитель — Старт",
+      "en": "Manufacturer — Start"
+    },
+    "path": "Start/",
+    "prices": [
+      {
+        "edition": "",
+        "rub": 239000
+      }
+    ]
+  },
+  "business": {
+    "title": {
+      "ru": "Производитель — Бизнес",
+      "en": "Manufacturer — Business"
+    },
+    "path": "Business/",
+    "prices": [
+      {
+        "edition": "",
+        "rub": 389000
+      }
+    ]
+  },
+  "pro": {
+    "title": {
+      "ru": "Производитель — ПРО",
+      "en": "Manufacturer — PRO"
+    },
+    "path": "Pro/",
+    "prices": [
+      {
+        "edition": "",
+        "rub": 849000
+      }
+    ]
+  },
+  "consumerstart": {
+    "title": {
+      "ru": "Потребитель — Старт",
+      "en": "Consumer — Start"
+    },
+    "path": "ConsumerStart/",
+    "prices": [
+      {
+        "edition": "",
+        "rub": 199000
+      }
+    ]
+  },
+  "consumerbusiness": {
+    "title": {
+      "ru": "Потребитель — Бизнес",
+      "en": "Consumer — Business"
+    },
+    "path": "ConsumerBusiness/",
+    "prices": [
+      {
+        "edition": "",
+        "rub": 349000
+      }
+    ]
+  },
+  "consumerpro": {
+    "title": {
+      "ru": "Потребитель — ПРО",
+      "en": "Consumer — PRO"
+    },
+    "path": "ConsumerPro/",
+    "prices": [
+      {
+        "edition": "",
+        "rub": 549000
+      }
+    ]
+  }
+};
   const bundles = {
     start: ['optcutting','boxpricecalculator','gofrotechcard'],
     business: ['optcutting','boxpricecalculator','gofrotechcard','boxpalletizer','knifemeter','composer'],
@@ -250,12 +541,11 @@
 
   const style = document.createElement('link');
   style.rel = 'stylesheet';
-  style.href = '/assets/program-news.css?v=20261205-1';
+  style.href = '/assets/program-news.css?v=20261205-2';
   document.head.appendChild(style);
-  const panel = document.createElement('section');
+  const panel = document.createElement('aside');
   panel.id = 'pt-program-news';
   panel.className = 'pt-news';
-  const isCollection = keys.length > 1;
   for (const lang of ['ru','en']) {
     const entries = [...new Set(keys.flatMap(key => NEWS[key][lang]))];
     // Dated announcements first, newest first; undated feature notes last.
@@ -269,29 +559,88 @@
     };
     entries.sort((a,b) => stamp(b)-stamp(a));
     const text = lang === 'ru'
-      ? {title:isCollection?'Новости программ':'Новости программы',more:'Все новости PackTuning',label:'Лента новостей программы',hint:'Обновления и возможности — из новостей каталога.'}
-      : {title:isCollection?'Product news':'Product news',more:'All PackTuning news',label:'Product news feed',hint:'Updates and features from the catalog news.'};
+      ? {title:'Новости',more:'Все новости',label:'Лента новостей программы'}
+      : {title:'News',more:'All news',label:'Product news feed'};
+    const compact = entries.map(html => {
+      const item = document.createElement('div');
+      item.innerHTML = html;
+      const headline = item.querySelector('a:has(b)') || item.querySelector('a');
+      const title = headline?.textContent.trim() || '';
+      const href = headline?.getAttribute('href') || '/?lang=' + lang + '#catalogNews';
+      item.querySelector('.newsMeta')?.remove();
+      headline?.remove();
+      const body = item.textContent.replace(/\s+/g, ' ').trim();
+      const sentence = body.match(/^.*?[.!?](?:\s|$)/)?.[0].trim() || body;
+      const summary = sentence.length > 220 ? sentence.slice(0, 217).replace(/\s+\S*$/, '') + '…' : sentence;
+      const li = document.createElement('li');
+      const link = document.createElement('a');
+      link.href = href;
+      link.textContent = title;
+      const description = document.createElement('p');
+      description.textContent = summary;
+      li.append(link, description);
+      return li.outerHTML;
+    });
+    const plan = PRICE_PLANS[route] || (keys.length === 1 ? PRICE_PLANS[keys[0]] : null);
+    const generalNotice = route === 'programcatalog' || (route === 'author' && keys.length > 1);
+    if ((plan || generalNotice) && Date.now() < Date.UTC(2026, 11, 31, 22)) {
+      const name = plan?.title[lang] || 'PackTuning';
+      const prices = plan?.prices.map(p => (p.edition ? p.edition + ' — ' : '') + new Intl.NumberFormat(lang === 'ru' ? 'ru-RU' : 'en-US').format(p.rub) + ' ₽').join('; ');
+      const priceTitle = lang === 'ru' ? name + ': повышение цен с 1 января' : name + ': price increases from 1 January';
+      const priceSummary = plan
+        ? (lang === 'ru'
+          ? 'С 1 января 2027 года планируется новая стоимость бессрочной лицензии на одно рабочее место: ' + prices + '. Купите сейчас, пока действует текущая цена.'
+          : 'Planned prices from 1 January 2027 for a perpetual single-workstation licence: ' + prices + ' (RUB). Buy now while the current price applies.')
+        : (lang === 'ru'
+          ? 'С 1 января 2027 года планируется повышение цен на 14 программ и 7 комплектов. Купите нужную программу сейчас, пока действуют текущие цены.'
+          : 'Prices for 14 applications and 7 bundles are scheduled to rise from 1 January 2027. Buy now while current prices apply.');
+      const priceBuy = lang === 'ru' ? 'Купить по текущей цене →' : 'Buy at the current price →';
+      const priceSubject = encodeURIComponent((lang === 'ru' ? 'Покупка по текущей цене: ' : 'Buy at the current price: ') + name);
+      compact.unshift(`<li class="pt-news-price" data-news="price-increase-2027"><a href="mailto:vguberniev@gmail.com?subject=${priceSubject}">${priceTitle}</a><p>${priceSummary}</p><a class="pt-news-buy" href="mailto:vguberniev@gmail.com?subject=${priceSubject}">${priceBuy}</a></li>`);
+    }
     const block = document.createElement('div');
     block.className = 'pt-news-' + lang;
     block.lang = lang;
-    block.innerHTML = `<div class="pt-news-head"><h2>${text.title}</h2><a href="/?lang=${lang}#catalogNews">${text.more} →</a></div><p class="pt-news-intro">${text.hint}</p><div class="pt-news-scroll" tabindex="0" role="region" aria-label="${text.label}"><ul>${entries.join('')}</ul></div>`;
+    block.innerHTML = `<div class="pt-news-head"><h2>${text.title}</h2></div><div class="pt-news-scroll" tabindex="0" role="region" aria-label="${text.label}"><ul>${compact.join('')}</ul></div><a class="pt-news-more" href="/?lang=${lang}#catalogNews">${text.more} →</a>`;
     panel.appendChild(block);
   }
-  const garland = document.getElementById('pt-program-garland');
-  const localizedMain = garland?.closest('main[data-lang]');
-  if (localizedMain) localizedMain.before(panel);
-  else if (garland) garland.after(panel);
-  else {
-    const main = document.querySelector('main');
-    const intro = main?.querySelector(':scope > section, :scope > .hero');
-    if (intro) intro.after(panel);
-    else if (main) main.prepend(panel);
-    else document.querySelector('footer')?.before(panel);
+  const layouts = new Map();
+  for (const heading of document.querySelectorAll('h1')) {
+    let intro = heading.closest('section');
+    const main = heading.closest('main');
+    if (main) {
+      intro = heading;
+      while (intro.parentElement !== main) intro = intro.parentElement;
+    }
+    const introGrid = heading.closest('.hero-grid, .heroGrid, .grid2, .hero-inner, .hero-content');
+    if (introGrid) intro = introGrid;
+    if (!intro || intro === document.body || intro.closest('.pt-news-layout')) continue;
+    const layout = document.createElement('div');
+    layout.className = 'pt-news-layout';
+    intro.before(layout);
+    const lead = document.createElement('div');
+    lead.className = 'pt-news-lead';
+    layout.appendChild(lead);
+    lead.appendChild(intro);
+    const language = main?.getAttribute('data-lang');
+    layouts.set(language === 'en' || language === 'ru' ? language : 'both', layout);
+  }
+  if (!layouts.size) {
+    const intro = document.querySelector('main > section');
+    if (!intro) return;
+    const layout = document.createElement('div');
+    layout.className = 'pt-news-layout';
+    intro.before(layout);
+    intro.classList.add('pt-news-lead');
+    layout.appendChild(intro);
+    layouts.set('both', layout);
   }
   function syncLanguage() {
     const lang = (document.documentElement.lang || 'ru').toLowerCase().startsWith('en') ? 'en' : 'ru';
     for (const block of panel.children) block.hidden = block.lang !== lang;
     panel.setAttribute('aria-label', lang === 'en' ? 'Product news' : 'Новости программы');
+    const layout = layouts.get(lang) || layouts.get('both') || layouts.values().next().value;
+    if (panel.parentElement !== layout) layout.appendChild(panel);
   }
   syncLanguage();
   new MutationObserver(syncLanguage).observe(document.documentElement, {attributes:true,attributeFilter:['lang']});

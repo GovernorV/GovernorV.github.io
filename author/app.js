@@ -19,6 +19,6 @@ document.querySelector('#travel-year')?.addEventListener('change',event=>{for(co
 if (!document.getElementById('pt-program-news-script')) {
  const newsScript = document.createElement('script');
  newsScript.id = 'pt-program-news-script';
- newsScript.src = '/assets/program-news.js?v=20261205-1';
+ newsScript.src = '/assets/program-news.js?v=20261205-2';
  document.body.appendChild(newsScript);
 }

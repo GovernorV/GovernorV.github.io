@@ -1,0 +1,291 @@
+{
+  "boxpalletizer": {
+    "title": {
+      "ru": "Паллетировщик",
+      "en": "Box Palletizer"
+    },
+    "path": "BoxPalletizer/",
+    "prices": [
+      {
+        "edition": "Standard",
+        "rub": 69900
+      },
+      {
+        "edition": "PRO",
+        "rub": 99900
+      }
+    ]
+  },
+  "optcutting": {
+    "title": {
+      "ru": "Раскройщик",
+      "en": "OptCutting"
+    },
+    "path": "OptCutting/",
+    "prices": [
+      {
+        "edition": "",
+        "rub": 119000
+      }
+    ]
+  },
+  "optpacker": {
+    "title": {
+      "ru": "Фасовщик",
+      "en": "Box Packing Optimizer"
+    },
+    "path": "OptPacker/",
+    "prices": [
+      {
+        "edition": "Standard",
+        "rub": 79900
+      },
+      {
+        "edition": "PRO",
+        "rub": 119000
+      }
+    ]
+  },
+  "unificator": {
+    "title": {
+      "ru": "Унификатор гофроящиков",
+      "en": "Corrugated Box Unifier"
+    },
+    "path": "Unificator/",
+    "prices": [
+      {
+        "edition": "",
+        "rub": 169000
+      }
+    ]
+  },
+  "gofrotechcard": {
+    "title": {
+      "ru": "ГофроТехКарта",
+      "en": "Corrugated Box Tech Card"
+    },
+    "path": "GofroTechCard/",
+    "prices": [
+      {
+        "edition": "Standard",
+        "rub": 119000
+      },
+      {
+        "edition": "PRO",
+        "rub": 149000
+      }
+    ]
+  },
+  "boxpricecalculator": {
+    "title": {
+      "ru": "Калькулятор гофроящиков",
+      "en": "Box Price Calculator"
+    },
+    "path": "BoxPriceCalculator/",
+    "prices": [
+      {
+        "edition": "Standard",
+        "rub": 69900
+      }
+    ]
+  },
+  "bottleoptimizer": {
+    "title": {
+      "ru": "Проектировщик бутылок",
+      "en": "Bottle Optimizer"
+    },
+    "path": "BottleOptimizer/",
+    "prices": [
+      {
+        "edition": "Standard",
+        "rub": 79900
+      },
+      {
+        "edition": "PRO",
+        "rub": 119000
+      }
+    ]
+  },
+  "truckloader-site": {
+    "title": {
+      "ru": "TruckLoader",
+      "en": "TruckLoader"
+    },
+    "path": "truckloader-site/",
+    "prices": [
+      {
+        "edition": "",
+        "rub": 79900
+      }
+    ]
+  },
+  "rollslitter": {
+    "title": {
+      "ru": "Раскройщик рулонов",
+      "en": "Roll Slitter"
+    },
+    "path": "rollslitter/",
+    "prices": [
+      {
+        "edition": "",
+        "rub": 79900
+      }
+    ]
+  },
+  "packsizer": {
+    "title": {
+      "ru": "Развесчик",
+      "en": "PackSizer"
+    },
+    "path": "PackSizer/",
+    "prices": [
+      {
+        "edition": "",
+        "rub": 44900
+      }
+    ]
+  },
+  "palletizer-site": {
+    "title": {
+      "ru": "Паллетировщик плит",
+      "en": "Sheet Palletizer"
+    },
+    "path": "palletizer-site/",
+    "prices": [
+      {
+        "edition": "",
+        "rub": 39900
+      }
+    ]
+  },
+  "boxtypes": {
+    "title": {
+      "ru": "Конструктор типов ящиков",
+      "en": "Box Type Designer"
+    },
+    "path": "BoxTypes/",
+    "prices": [
+      {
+        "edition": "",
+        "rub": 44900
+      }
+    ]
+  },
+  "standards": {
+    "title": {
+      "ru": "Справочник ГОСТов",
+      "en": "GOST Standards Guide"
+    },
+    "path": "Standards/",
+    "prices": [
+      {
+        "edition": "",
+        "rub": 11900
+      }
+    ]
+  },
+  "gost": {
+    "title": {
+      "ru": "Расчёт нагрузки по ГОСТ",
+      "en": "GOST Load Calculator"
+    },
+    "path": "gost/",
+    "prices": [
+      {
+        "edition": "",
+        "rub": 11900
+      }
+    ]
+  },
+  "gostbundle": {
+    "title": {
+      "ru": "Комплект «ГОСТы»",
+      "en": "GOST Bundle"
+    },
+    "path": "GOSTBundle/",
+    "prices": [
+      {
+        "edition": "",
+        "rub": 19900
+      }
+    ]
+  },
+  "start": {
+    "title": {
+      "ru": "Производитель — Старт",
+      "en": "Manufacturer — Start"
+    },
+    "path": "Start/",
+    "prices": [
+      {
+        "edition": "",
+        "rub": 239000
+      }
+    ]
+  },
+  "business": {
+    "title": {
+      "ru": "Производитель — Бизнес",
+      "en": "Manufacturer — Business"
+    },
+    "path": "Business/",
+    "prices": [
+      {
+        "edition": "",
+        "rub": 389000
+      }
+    ]
+  },
+  "pro": {
+    "title": {
+      "ru": "Производитель — ПРО",
+      "en": "Manufacturer — PRO"
+    },
+    "path": "Pro/",
+    "prices": [
+      {
+        "edition": "",
+        "rub": 849000
+      }
+    ]
+  },
+  "consumerstart": {
+    "title": {
+      "ru": "Потребитель — Старт",
+      "en": "Consumer — Start"
+    },
+    "path": "ConsumerStart/",
+    "prices": [
+      {
+        "edition": "",
+        "rub": 199000
+      }
+    ]
+  },
+  "consumerbusiness": {
+    "title": {
+      "ru": "Потребитель — Бизнес",
+      "en": "Consumer — Business"
+    },
+    "path": "ConsumerBusiness/",
+    "prices": [
+      {
+        "edition": "",
+        "rub": 349000
+      }
+    ]
+  },
+  "consumerpro": {
+    "title": {
+      "ru": "Потребитель — ПРО",
+      "en": "Consumer — PRO"
+    },
+    "path": "ConsumerPro/",
+    "prices": [
+      {
+        "edition": "",
+        "rub": 549000
+      }
+    ]
+  }
+}
