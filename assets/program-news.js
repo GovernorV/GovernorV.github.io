@@ -541,7 +541,7 @@
 
   const style = document.createElement('link');
   style.rel = 'stylesheet';
-  style.href = '/assets/program-news.css?v=20261205-2';
+  style.href = '/assets/program-news.css?v=20261205-3';
   document.head.appendChild(style);
   const panel = document.createElement('aside');
   panel.id = 'pt-program-news';
@@ -595,8 +595,7 @@
           ? 'С 1 января 2027 года планируется повышение цен на 14 программ и 7 комплектов. Купите нужную программу сейчас, пока действуют текущие цены.'
           : 'Prices for 14 applications and 7 bundles are scheduled to rise from 1 January 2027. Buy now while current prices apply.');
       const priceBuy = lang === 'ru' ? 'Купить по текущей цене →' : 'Buy at the current price →';
-      const priceSubject = encodeURIComponent((lang === 'ru' ? 'Покупка по текущей цене: ' : 'Buy at the current price: ') + name);
-      compact.unshift(`<li class="pt-news-price" data-news="price-increase-2027"><a href="mailto:vguberniev@gmail.com?subject=${priceSubject}">${priceTitle}</a><p>${priceSummary}</p><a class="pt-news-buy" href="mailto:vguberniev@gmail.com?subject=${priceSubject}">${priceBuy}</a></li>`);
+      compact.unshift(`<li class="pt-news-price" data-news="price-increase-2027"><a href="#" data-pt-price-link>${priceTitle}</a><p>${priceSummary}</p><a class="pt-news-buy" href="#" data-pt-price-link>${priceBuy}</a></li>`);
     }
     const block = document.createElement('div');
     block.className = 'pt-news-' + lang;
@@ -635,13 +634,47 @@
     layout.appendChild(intro);
     layouts.set('both', layout);
   }
+  function currentPriceHref(lang) {
+    const key = PRICE_PLANS[route] ? route : keys.length === 1 ? keys[0] : null;
+    const special = {
+      boxpalletizer: {ru:'ru-price',en:'en-pricing'},
+      boxpricecalculator: {ru:'ru-pricing',en:'en-pricing'},
+      gost: {ru:'ru-price',en:'en-price'},
+      'truckloader-site': {ru:'prices',en:'prices'}
+    };
+    const id = special[key]?.[lang] || (key === 'standards' ? 'pt-current-prices' : 'pricing');
+    if (route === 'author' || route === 'programcatalog') {
+      const plan = PRICE_PLANS[key];
+      return plan ? '/' + plan.path + '?lang=' + lang + '#' + id : '/?lang=' + lang + '#products';
+    }
+    let target = document.getElementById(id);
+    if (!target) {
+      const heading = [...document.querySelectorAll('h2')].find(h => !h.closest('#pt-program-news') && /₽|€|стоимость|pricing/i.test(h.textContent));
+      target = heading?.closest('section');
+      if (target && !target.id) target.id = 'pt-current-prices';
+    }
+    if (target) target.classList.add('pt-current-prices-target');
+    return target ? '#' + target.id : '/?lang=' + lang + '#products';
+  }
   function syncLanguage() {
     const lang = (document.documentElement.lang || 'ru').toLowerCase().startsWith('en') ? 'en' : 'ru';
     for (const block of panel.children) block.hidden = block.lang !== lang;
     panel.setAttribute('aria-label', lang === 'en' ? 'Product news' : 'Новости программы');
+    for (const link of panel.querySelectorAll('[data-pt-price-link]')) link.setAttribute('href', currentPriceHref(link.closest('[lang]').lang));
     const layout = layouts.get(lang) || layouts.get('both') || layouts.values().next().value;
     if (panel.parentElement !== layout) layout.appendChild(panel);
   }
+  panel.addEventListener('click', event => {
+    const link = event.target.closest('[data-pt-price-link]');
+    if (!link || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    const href = link.getAttribute('href');
+    if (!href?.startsWith('#')) return;
+    const target = document.getElementById(href.slice(1));
+    if (!target) return;
+    event.preventDefault();
+    history.pushState(null, '', href);
+    target.scrollIntoView({behavior:'instant',block:'start'});
+  });
   syncLanguage();
   new MutationObserver(syncLanguage).observe(document.documentElement, {attributes:true,attributeFilter:['lang']});
 })();

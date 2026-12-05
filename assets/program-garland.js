@@ -314,6 +314,6 @@
   if (!document.body || document.getElementById('pt-program-news-script')) return;
   const script = document.createElement('script');
   script.id = 'pt-program-news-script';
-  script.src = '/assets/program-news.js?v=20261205-2';
+  script.src = '/assets/program-news.js?v=20261205-3';
   document.body.appendChild(script);
 })();

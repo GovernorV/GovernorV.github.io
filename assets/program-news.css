@@ -22,3 +22,5 @@ html[data-theme="night"] .pt-news .newsMeta,html.night-theme .pt-news .newsMeta,
 html[data-theme="night"] .pt-news li p,html.night-theme .pt-news li p{color:var(--muted,#bdcce0)}
 @media(max-width:900px){.pt-news-layout{grid-template-columns:minmax(0,1fr);margin-top:24px}.pt-news{max-height:400px}.pt-news>div:not([hidden]){max-height:346px}}
 @media(max-width:640px){.pt-news-layout{width:calc(100% - 24px);gap:18px;margin:18px auto}.pt-news{padding:20px}.pt-news .pt-news-head h2{font-size:25px}}
+
+.pt-current-prices-target{scroll-margin-top:160px}
