@@ -308,3 +308,12 @@
     attributeFilter: ["lang", "data-lang", "class", "hidden"]
   });
 })();
+
+// Shared product news also reaches project sites hosted in separate repositories.
+(() => {
+  if (!document.body || document.getElementById('pt-program-news-script')) return;
+  const script = document.createElement('script');
+  script.id = 'pt-program-news-script';
+  script.src = '/assets/program-news.js?v=20261205-1';
+  document.body.appendChild(script);
+})();

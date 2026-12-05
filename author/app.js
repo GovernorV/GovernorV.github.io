@@ -14,3 +14,11 @@ function filterWorks(category){
 for(const button of filters)button.addEventListener('click',()=>{const category=button.dataset.filter;history.replaceState(null,'',category==='all'?location.pathname:'#'+category);filterWorks(category);});
 if(filters.length){filterWorks(location.hash.slice(1)||'all');window.addEventListener('hashchange',()=>filterWorks(location.hash.slice(1)||'all'));}
 document.querySelector('#travel-year')?.addEventListener('change',event=>{for(const item of document.querySelectorAll('[data-year]'))item.hidden=event.target.value!=='all'&&event.target.value!==item.dataset.year;});
+
+// Product news is shared with the PackTuning catalog.
+if (!document.getElementById('pt-program-news-script')) {
+ const newsScript = document.createElement('script');
+ newsScript.id = 'pt-program-news-script';
+ newsScript.src = '/assets/program-news.js?v=20261205-1';
+ document.body.appendChild(newsScript);
+}
