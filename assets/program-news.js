@@ -619,7 +619,15 @@
       block.innerHTML = '<ul style="list-style:none;margin:0;padding:0">' + NEWS.composer[lang].join('') + '</ul><a class="pt-news-more" href="/?lang=' + lang + '#catalogNews">' + (lang === 'ru' ? 'Все новости' : 'All news') + ' →</a>';
       history.appendChild(block);
     }
-    panel.replaceChildren(...headings, composerSource, history);
+    const stream = document.createElement('div');
+    stream.className = 'pt-news-scroll';
+    stream.style.flex = '1';
+    stream.style.minHeight = '0';
+    stream.append(composerSource, history);
+    panel.replaceChildren(...headings, stream);
+    panel.style.display = 'flex';
+    panel.style.flexDirection = 'column';
+    panel.style.height = '560px';
     panel.classList.add('composer-news');
     sourcePanel.remove();
     const hero = document.querySelector('.hero-grid');
