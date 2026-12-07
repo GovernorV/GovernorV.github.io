@@ -603,6 +603,17 @@
     block.innerHTML = `<div class="pt-news-head"><h2>${text.title}</h2></div><div class="pt-news-scroll" tabindex="0" role="region" aria-label="${text.label}"><ul>${compact.join('')}</ul></div><a class="pt-news-more" href="/?lang=${lang}#catalogNews">${text.more} →</a>`;
     panel.appendChild(block);
   }
+  // Composer supplies its full current announcement to the shared right-hand panel.
+  const composerSource = route === 'composer' ? document.querySelector('.composer-news #news-2026-12-07') : null;
+  if (composerSource) {
+    const sourcePanel = composerSource.closest('aside');
+    const headings = [...sourcePanel.querySelectorAll(':scope > h2')];
+    panel.replaceChildren(...headings, composerSource);
+    panel.classList.add('composer-news');
+    sourcePanel.remove();
+    const hero = document.querySelector('.hero-grid');
+    if (hero) hero.style.display = 'block';
+  }
   const layouts = new Map();
   for (const heading of document.querySelectorAll('h1')) {
     let intro = heading.closest('section');
@@ -658,7 +669,7 @@
   }
   function syncLanguage() {
     const lang = (document.documentElement.lang || 'ru').toLowerCase().startsWith('en') ? 'en' : 'ru';
-    for (const block of panel.children) block.hidden = block.lang !== lang;
+    if (!composerSource) for (const block of panel.children) block.hidden = block.lang !== lang;
     panel.setAttribute('aria-label', lang === 'en' ? 'Product news' : 'Новости программы');
     for (const link of panel.querySelectorAll('[data-pt-price-link]')) link.setAttribute('href', currentPriceHref(link.closest('[lang]').lang));
     const layout = layouts.get(lang) || layouts.get('both') || layouts.values().next().value;
