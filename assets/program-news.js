@@ -608,7 +608,18 @@
   if (composerSource) {
     const sourcePanel = composerSource.closest('aside');
     const headings = [...sourcePanel.querySelectorAll(':scope > h2')];
-    panel.replaceChildren(...headings, composerSource);
+    const history = document.createElement('article');
+    history.id = 'news-2026-10-04';
+    history.style.borderTop = '1px solid var(--line)';
+    history.style.marginTop = '20px';
+    history.style.paddingTop = '16px';
+    for (const lang of ['ru','en']) {
+      const block = document.createElement('div');
+      block.dataset.lang = lang;
+      block.innerHTML = '<ul style="list-style:none;margin:0;padding:0">' + NEWS.composer[lang].join('') + '</ul><a class="pt-news-more" href="/?lang=' + lang + '#catalogNews">' + (lang === 'ru' ? 'Все новости' : 'All news') + ' →</a>';
+      history.appendChild(block);
+    }
+    panel.replaceChildren(...headings, composerSource, history);
     panel.classList.add('composer-news');
     sourcePanel.remove();
     const hero = document.querySelector('.hero-grid');
