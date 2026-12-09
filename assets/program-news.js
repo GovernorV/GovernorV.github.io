@@ -148,9 +148,11 @@
   },
   "optpacker": {
     "ru": [
+      "<li data-news=\"optpacker-size-optimization-2026-12-09\"><span class=\"newsMeta\">09.12.2026 · обновление программы</span><a href=\"https://governorv.github.io/OptPacker/?lang=ru#box-size-optimization\"><b>Фасовщик PRO: подбор размеров ящика по расходу гофрокартона.</b></a> Задайте диапазоны длины, ширины и высоты с отдельным шагом перебора для каждого размера, вес изделия и допустимый вес нетто. Программа выбирает размеры с минимальной площадью заготовки на одно изделие (м²/шт), учитывая укладку и ограничения выбранного типа ящика; по умолчанию — 0201. Найденные размеры подставляются в расчёт, а кнопка «Исходные размеры» позволяет вернуться к первоначальному варианту. Площадь заготовки выбранного типа и расход на изделие показываются также при обычном расчёте.</li>",
       "<li><span class=\"newsMeta\">30.06.2026 · PackTalks</span><a href=\"https://governorv.github.io/OptPacker/?lang=ru\"><b>Фасовщик.</b></a> Модуль оптимальной укладки изделий выделен из ПОЯС в самостоятельную программу; теперь он также выбирает ящики из ГОСТа.</li>"
     ],
     "en": [
+      "<li data-news=\"optpacker-size-optimization-2026-12-09\"><span class=\"newsMeta\">9 Dec 2026 · software update</span><a href=\"https://governorv.github.io/OptPacker/?lang=en#box-size-optimization\"><b>OptPacker PRO: box size optimization by board area per item.</b></a> Set length, width and height ranges with an independent search step for each dimension, item weight and net weight limits. The program selects dimensions that minimize blank area per item (m²/item), respecting the packing layout and dimensional restrictions of the selected box style; the default is 0201. The best dimensions are applied and recalculated, while “Original dimensions” restores the starting values. The selected style’s blank area and area per item are also shown in regular calculations.</li>",
       "<li><span class=\"newsMeta\">30 Jun 2026 · PackTalks</span><a href=\"https://governorv.github.io/OptPacker/?lang=en\"><b>OptPacker.</b></a> The optimal in-box arrangement module became a standalone POJAS application and now also selects boxes from GOST.</li>"
     ]
   },
