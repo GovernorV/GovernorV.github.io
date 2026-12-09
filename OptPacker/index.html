@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Фасовщик — оптимальная укладка изделий в ящик</title>
-  <meta name="description" content="Фасовщик: Windows-программа для оптимальной укладки изделий в ящик, расчета количества изделий, коэффициентов заполнения и заготовки FEFCO 0201.">
+  <meta name="description" content="Фасовщик: Windows-программа для оптимальной укладки изделий в ящик, расчета количества изделий, коэффициентов заполнения и заготовки выбранного типа ящика; в PRO — подбор размеров по минимуму м²/шт.">
   <meta name="keywords" content="Фасовщик, упаковка в ящик, оптимальная укладка, box packing optimizer, FEFCO 0201, расчет упаковки">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="canonical" href="https://governorv.github.io/OptPacker/">
@@ -13,13 +13,13 @@
   <link rel="alternate" hreflang="x-default" href="https://governorv.github.io/OptPacker/">
   <link rel="icon" href="assets/app.ico">
   <meta property="og:title" content="Фасовщик — оптимальная укладка изделий в ящик">
-  <meta property="og:description" content="Расчет схем укладки изделий в ящик, плотности заполнения и заготовки FEFCO 0201.">
+  <meta property="og:description" content="Укладка изделий, выбор типа ящика и оптимизация размеров по площади заготовки на одно изделие в Фасовщике PRO.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://governorv.github.io/OptPacker/">
   <meta property="og:image" content="https://governorv.github.io/OptPacker/assets/catalog-ru.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Box Packing Optimizer">
-  <meta name="twitter:description" content="Windows software for optimal product placement into boxes, fill efficiency and FEFCO 0201 blank calculation.">
+  <meta name="twitter:description" content="Product packing, box style selection and PRO box size optimization by blank area per item.">
   <meta name="twitter:image" content="https://governorv.github.io/OptPacker/assets/catalog-en.png">
   <style>
     :root {
@@ -415,8 +415,8 @@ html[data-theme=night] .pt-bundles .pt-bundle-cover{background:#071221}
       <div class="hero-card">
         <h1 data-lang="ru">Фасовщик</h1>
         <h1 data-lang="en">Box Packing Optimizer</h1>
-        <p class="lead" data-lang="ru">Программа для подбора оптимальной схемы размещения изделий в ящике: считает количество изделий, коэффициенты заполнения и параметры заготовки FEFCO 0201.</p>
-        <p class="lead" data-lang="en">Windows software for selecting the best product arrangement in a box: item count, fill efficiency and FEFCO 0201 blank parameters.</p>
+        <p class="lead" data-lang="ru">Программа подбирает схему укладки, считает количество изделий, заполнение и заготовку выбранного типа ящика. Фасовщик PRO также подбирает размеры по минимальной площади заготовки на одно изделие.</p>
+        <p class="lead" data-lang="en">Calculate product packing layouts, item counts, fill efficiency and blanks for the selected box style. OptPacker PRO also selects box dimensions to minimize blank area per item.</p>
         <div class="chips">
           <span class="chip" data-lang="ru">7 типов изделий</span><span class="chip" data-lang="en">7 product types</span>
           <span class="chip" data-lang="ru">Свободная, решетчатая и перегородочная укладка</span><span class="chip" data-lang="en">Free, grid and partition packing</span>
@@ -434,7 +434,7 @@ html[data-theme=night] .pt-bundles .pt-bundle-cover{background:#071221}
         </div>
       </div>
       <div class="hero-card kpi">
-        <div><b>FEFCO 0201</b><span data-lang="ru">расчет заготовки ящика</span><span data-lang="en">box blank calculation</span></div>
+        <div><b>м²/шт · m²/item</b><span data-lang="ru">критерий оптимизации размеров в PRO</span><span data-lang="en">PRO box size optimization criterion</span></div>
         <div><b>PDF</b><span data-lang="ru">отчет со схемой укладки</span><span data-lang="en">report with packing layout</span></div>
         <div><b>JSON</b><span data-lang="ru">автоматическая обработка в PRO-версии</span><span data-lang="en">automatic processing in the PRO version</span></div>
       </div>
@@ -445,6 +445,31 @@ html[data-theme=night] .pt-bundles .pt-bundle-cover{background:#071221}
     <section class="capabilities-card" id="features">
       <img class="capabilities-image" data-lang="ru" src="assets/features-ru.png" alt="Что умеет программа Фасовщик">
       <img class="capabilities-image" data-lang="en" src="assets/features-en.png" alt="What the Box Packing Optimizer can do">
+    </section>
+
+    <section class="card" id="box-size-optimization">
+      <div data-lang="ru">
+        <h2>Фасовщик PRO: оптимизация размеров ящика</h2>
+        <p>Подберите ящик с минимальным расходом гофрокартона на изделие. Критерий — площадь заготовки, делённая на число изделий в ящике, в м²/шт.</p>
+        <ul>
+          <li>Задайте минимальные и максимальные длину, ширину и высоту, а также отдельный шаг перебора для каждого размера. По умолчанию — 1 мм; можно вводить дробные значения. Обе границы диапазона включаются в поиск.</li>
+          <li>Укажите вес изделия в граммах и границы веса нетто. Нетто рассчитывается как вес изделия × количество изделий; учитываются выбранные установки, режим укладки, перегородки и деформация.</li>
+          <li>Выберите тип ящика; по умолчанию — 0201. Площадь заготовки считается по формуле выбранного типа, а допустимость размеров проверяется по ограничениям Гофротехкарты. Неподходящий тип выбрать нельзя; недопустимые сочетания размеров пропускаются при поиске.</li>
+          <li>Нажмите «Оптимизировать размер»: лучший вариант подставится в исходные поля и будет пересчитан со схемой укладки. «Исходные размеры» вернут первоначальный вариант. Поиск можно отменить.</li>
+        </ul>
+        <p>Площадь заготовки выбранного типа и площадь ящика на одно изделие отображаются также в обычном расчёте, без оптимизации.</p>
+      </div>
+      <div data-lang="en">
+        <h2>OptPacker PRO: box size optimization</h2>
+        <p>Select a box that minimizes corrugated board consumption per item. The criterion is blank area divided by the number of packed items, in m²/item.</p>
+        <ul>
+          <li>Enter minimum and maximum length, width and height, with an independent search step for each dimension. The default is 1 mm; fractional values are supported. Both range endpoints are included.</li>
+          <li>Enter item weight in grams and net weight limits. Net weight equals item weight × item count. Allowed orientations, packing mode, partitions and deformation settings are respected.</li>
+          <li>Select a box style; the default is 0201. Blank area uses the selected style’s formula, and dimension validity follows Corrugated Box Tech Card restrictions. Invalid styles cannot be selected; invalid dimension combinations are skipped during the search.</li>
+          <li>Click “Optimize size” to apply the best dimensions and recalculate the packing layout. “Original dimensions” restores the starting box. The search can be cancelled.</li>
+        </ul>
+        <p>The selected style’s blank area and area per item are also displayed in regular calculations without optimization.</p>
+      </div>
     </section>
 
     <section class="card language-card" id="languages">
