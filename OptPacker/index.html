@@ -147,6 +147,8 @@
     .kpi { display: grid; gap: 12px; }
     .kpi div { background: rgba(255,255,255,.08); border: 1px solid var(--line); border-radius: 18px; padding: 16px; }
     .kpi b { display: block; font-size: 28px; color: var(--accent2); }
+    .kpi b[data-lang] { display: none; }
+    html[lang="ru"] .kpi b[data-lang="ru"], html[lang="en"] .kpi b[data-lang="en"] { display: block; }
     main { display: grid; gap: 24px; padding-bottom: 42px; }
     .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
     .feature { padding: 18px; border-radius: 18px; background: rgba(255,255,255,.07); border: 1px solid rgba(116,204,255,.22); }
