@@ -606,7 +606,7 @@
     panel.appendChild(block);
   }
   // Composer supplies its full current announcement to the shared right-hand panel.
-  const composerSource = route === 'composer' ? document.querySelector('.composer-news #news-2026-12-07') : null;
+  const composerSource = route === 'composer' ? document.querySelector('.composer-news > article') : null;
   if (composerSource) {
     const sourcePanel = composerSource.closest('aside');
     const headings = [...sourcePanel.querySelectorAll(':scope > h2')];
@@ -625,7 +625,7 @@
     stream.className = 'pt-news-scroll';
     stream.style.flex = '1';
     stream.style.minHeight = '0';
-    stream.append(composerSource, history);
+    stream.append(...sourcePanel.querySelectorAll(':scope > article'), history);
     panel.replaceChildren(...headings, stream);
     panel.style.display = 'flex';
     panel.style.flexDirection = 'column';
