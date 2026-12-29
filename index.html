@@ -811,7 +811,7 @@ footer{
   <style>.social-language-cluster{display:inline-flex;align-items:center;margin-left:auto;flex:0 0 auto}.social-language-cluster .social-menu{margin-left:0!important;margin-right:16px!important;padding-right:16px!important}@media(max-width:640px){.social-language-cluster .social-menu{margin-right:10px!important;padding-right:10px!important}}</style>
   <link rel="stylesheet" href="assets/unified-language.css">
 <link rel="stylesheet" href="/assets/theme-switcher.css?v=20260811-2">
-</head>
+<script src="/assets/program-prices-2027.js?v=20261229-1"></script></head>
 
 <body>
 
@@ -3126,7 +3126,7 @@ if (p.cover) {
 
       const priceMain = document.createElement("div");
       priceMain.className = "priceMain";
-      priceMain.textContent = p.pricing[lang].main;
+      priceMain.textContent = window.PTPriceSwitch?.replaceDisplay(p.pricing[lang].main, p.id) ?? p.pricing[lang].main;
 
       priceTitle.appendChild(priceLabel);
       priceTitle.appendChild(priceMain);
@@ -3135,7 +3135,7 @@ if (p.cover) {
       list.className = "priceList";
       for (const line of p.pricing[lang].lines){
         const li = document.createElement("li");
-        li.textContent = line;
+        li.textContent = window.PTPriceSwitch?.replaceDisplay(line, p.id) ?? line;
         list.appendChild(li);
       }
 
@@ -3255,6 +3255,7 @@ if (p.cover) {
   });
 
   applyTheme(detectInitialTheme());
+  window.addEventListener('pt-prices-effective', () => renderCards(document.documentElement.lang === 'en' ? EN : RU));
   showLang(detectInitialLang());
   setInterval(() => {
     applyTheme(automaticTheme());
