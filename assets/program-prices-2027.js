@@ -94,17 +94,19 @@
   const routes = key => MAP[ALIAS[key] || key];
   const active = (now = Date.now()) => now >= EFFECTIVE;
   // Match full currency-qualified amounts, never bare numbers, dates, versions or account numbers.
-  const rub = /(?<![\d.,])\d+(?:[ \u00a0\u202f]\d{3})*(?=[ \u00a0\u202f]*(?:₽|руб(?:\.|лей)?(?![а-я])|р\.))/giu;
+  const rub = /₽[ \u00a0\u202f]*\d+(?:[, \u00a0\u202f]\d{3})*|(?<![\d.,])\d+(?:[, \u00a0\u202f]\d{3})*(?=[ \u00a0\u202f]*(?:₽|руб(?:\.|лей)?(?![а-я])|р\.))/giu;
   const eur = /€[ \u00a0\u202f]*\d+(?:[, \u00a0\u202f]\d{3})*(?:\.\d{1,2})?(?!\d)|(?<![\d.,])\d+(?:[ \u00a0\u202f,]\d{3})*(?:\.\d{1,2})?(?=[ \u00a0\u202f]*€)/gu;
   function replaceDisplay(value, key, now = Date.now()) {
     const map = routes(key);
     if (!active(now) || !map || typeof value !== 'string') return value;
     const replaceRub = raw => {
-      const n = Number(raw.replace(/[ \u00a0\u202f]/g,''));
+      const prefix = raw.match(/^₽[ \u00a0\u202f]*/)?.[0] || '';
+      const numeric = raw.slice(prefix.length);
+      const n = Number(numeric.replace(/[, \u00a0\u202f]/g,''));
       const next = map[n];
       if (next == null) return raw;
-      const sep = raw.match(/[ \u00a0\u202f]/)?.[0] || ' ';
-      return String(next).replace(/\B(?=(\d{3})+(?!\d))/g,sep);
+      const sep = numeric.match(/[, \u00a0\u202f]/)?.[0] || (prefix ? ',' : ' ');
+      return prefix + String(next).replace(/\B(?=(\d{3})+(?!\d))/g,sep);
     };
     const replaceEur = raw => {
       const hasPrefix = raw.startsWith('€');
