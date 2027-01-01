@@ -955,9 +955,9 @@ footer{
       </div>
 
       <figure class="integrationGraph">
-        <img id="integrationGraph" src="assets/integration/packtuning-pro-integration-ru.png?v=20260823-2" alt="Граф интеграций PackTuning PRO: семь связей, включая Справочник ГОСТов" loading="lazy">
-        <figcaption class="lang-ru">Семь реализованных связей между программами. Двусторонняя стрелка означает обмен данными в обоих направлениях.</figcaption>
-        <figcaption class="lang-en">Seven implemented connections between applications. A two-way arrow means data can be transferred in both directions.</figcaption>
+        <a href="assets/integration/packtuning-integration-2027-01-01-ru.svg" target="_blank" rel="noopener"><img id="integrationGraph" src="assets/integration/packtuning-integration-2027-01-01-ru.svg" alt="Граф интеграций PackTuning: 31 документированная связь и 3 JSON-связи с неуточнённым направлением" width="1506" height="1088" loading="lazy"></a>
+        <figcaption class="lang-ru">31 документированная связь и 3 JSON-связи с неуточнённым направлением. Интегратор показан отдельно. Нажмите на граф, чтобы открыть его в полном размере.</figcaption>
+        <figcaption class="lang-en">31 documented connections and 3 JSON links with unspecified direction. The Navigator launcher is shown separately. Click the graph to view it at full size.</figcaption>
       </figure>
 
       <div class="lang-ru">
@@ -969,12 +969,12 @@ footer{
           <div class="integrationStep"><span class="integrationStepNum">4</span><b>Продолжение работы</b><p>Пользователь меняет параметры, пересчитывает и формирует отчёты. В отличие от режима дежурства, исходный файл не удаляется после молчаливой обработки.</p></div>
         </div>
 
-        <h3>Что передаётся по каждой связи</h3>
+        <h3>Примеры обмена данными между программами</h3>
         <div class="integrationLinks">
           <article class="integrationLink"><h3>Справочник ГОСТов ⇄ расчётные модули</h3><p>Справочник передаёт номер ящика, ГОСТ и внутренние размеры в Раскройщик, Фасовщик PRO, Паллетировщик PRO, Калькулятор PRO, ГофроТехКарту PRO и расчёт предельной нагрузки. В каждой из этих программ команда «Выбрать из ГОСТа» открывает справочник в режиме выбора и возвращает размеры обратно.</p></article>
           <article class="integrationLink"><h3>Раскройщик → ГофроТехКарта PRO</h3><p>Из свойств заказа передаются тип изделия, размеры ящика и заготовки, количество, тип и марка картона, профиль, цвета и другие заполненные производственные данные. Технологическая карта открывается с готовой исходной записью.</p></article>
           <article class="integrationLink"><h3>Раскройщик → Калькулятор PRO</h3><p>Для ящика передаются внутренние размеры, количество, профиль и марка картона. Для типа «Гофрозаготовка» Калькулятор автоматически открывается в режиме «Гофролист» и получает длину и ширину самой заготовки — размеры ящика не требуются.</p></article>
-          <article class="integrationLink"><h3>Раскройщик → Паллетировщик PRO</h3><p>Ящики передаются в обычный режим укладки. Гофрозаготовки открываются в режиме расчёта пачек: длина пачки равна половине длины заготовки, ширина — ширине заготовки, в пачке 30 листов, а высота рассчитывается по профилю гофры. Поля размеров ящика при этом остаются пустыми.</p></article>
+          <article class="integrationLink"><h3>Раскройщик ⇄ Паллетировщик PRO</h3><p>Ящики передаются в обычный режим укладки. Гофрозаготовки открываются в режиме расчёта пачек: длина пачки равна половине длины заготовки, ширина — ширине заготовки, в пачке 30 листов, а высота рассчитывается по профилю гофры. Поля размеров ящика при этом остаются пустыми.</p></article>
           <article class="integrationLink"><h3>Фасовщик PRO → Паллетировщик PRO</h3><p>Команда «Укладка на поддон» передаёт рассчитанные размеры заполненного ящика, количество ящиков и связанные параметры упаковки. Паллетировщик сразу показывает вариант транспортной укладки, не требуя повторно набирать данные.</p></article>
           <article class="integrationLink"><h3>ГофроТехКарта PRO → Паллетировщик PRO</h3><p>Из текущей техкарты передаются геометрия и тираж ящика, профиль гофры и доступные параметры изделия. Это связывает разработку конструкции с проверкой количества ящиков на поддоне.</p></article>
           <article class="integrationLink"><h3>Калькулятор PRO ⇄ Паллетировщик PRO</h3><p>Паллетировщик запускается в режиме пачек и получает размеры пачки, количество заготовок в пачке, профиль и тираж. Пользователь может изменить условия укладки; непосредственно перед закрытием Паллетировщик возвращает актуальный результат в поле «Количество пачек на поддоне» Калькулятора.</p></article>
@@ -992,12 +992,12 @@ footer{
           <div class="integrationStep"><span class="integrationStepNum">4</span><b>Continue working</b><p>The user can change parameters, recalculate and create reports. Unlike watch mode, the job is not silently processed and deleted.</p></div>
         </div>
 
-        <h3>Data flow for each connection</h3>
+        <h3>Examples of data flow between applications</h3>
         <div class="integrationLinks">
           <article class="integrationLink"><h3>GOST Standards Guide ⇄ calculation modules</h3><p>The guide sends the box number, GOST and internal dimensions to OptCutting, OptPacker PRO, Palletizer PRO, Cost Calculator PRO, GofroTechCard PRO and Box Strength Calculator. In each application, “Select from GOST” opens the guide as a picker and returns the dimensions.</p></article>
           <article class="integrationLink"><h3>OptCutting → GofroTechCard PRO</h3><p>The job supplies product type, box and blank dimensions, quantity, board type and grade, flute profile, colors and other populated production data. The tech card opens with the source record ready for work.</p></article>
           <article class="integrationLink"><h3>OptCutting → Cost Calculator PRO</h3><p>Box jobs supply internal dimensions, quantity, flute profile and board grade. A corrugated blank automatically opens the Calculator in sheet mode and supplies the blank length and width, so box dimensions are not required.</p></article>
-          <article class="integrationLink"><h3>OptCutting → Palletizer PRO</h3><p>Boxes use standard pallet stacking. Corrugated blanks use bundle mode: bundle length is half the blank length, width equals blank width, each bundle contains 30 sheets and bundle height is calculated from the flute profile. Box dimension fields remain empty.</p></article>
+          <article class="integrationLink"><h3>OptCutting ⇄ Palletizer PRO</h3><p>Boxes use standard pallet stacking. Corrugated blanks use bundle mode: bundle length is half the blank length, width equals blank width, each bundle contains 30 sheets and bundle height is calculated from the flute profile. Box dimension fields remain empty.</p></article>
           <article class="integrationLink"><h3>OptPacker PRO → Palletizer PRO</h3><p>The “Pallet stacking” command transfers the calculated filled-box dimensions, box quantity and related packaging parameters. Palletizer immediately displays the transport stacking arrangement without repeated data entry.</p></article>
           <article class="integrationLink"><h3>GofroTechCard PRO → Palletizer PRO</h3><p>The current tech card supplies box geometry and production quantity, flute profile and available product parameters. This connects structural design with the pallet quantity check.</p></article>
           <article class="integrationLink"><h3>Cost Calculator PRO ⇄ Palletizer PRO</h3><p>Palletizer opens in bundle mode and receives bundle dimensions, sheets per bundle, flute profile and job quantity. Conditions can be changed; immediately before closing, Palletizer returns the current result to the Calculator’s “Bundles per pallet” field.</p></article>
@@ -1101,7 +1101,7 @@ footer{
             </div>
             <p>Единая лента обновлений программ и общих новостей проекта. Сводка обновлена 9 декабря 2026 года.</p>
           </div>
-          <div class="integrationNote"><p><b>Общее обновление PackTuning PRO.</b> Реализовано семь связей между программами: размеры и параметры заказа передаются без повторного ручного ввода, а Справочник ГОСТов работает как общий источник стандартных ящиков.</p></div>
+          <div class="integrationNote"><p><b>Интеграции PackTuning (01.01.2027).</b> На актуальном графе показаны 31 документированная связь и 3 JSON-связи с неуточнённым направлением. Включены прямые интеграции, Справочник ГОСТов, Справочник сырья и общая база конструкций. Интегратор Navigator показан отдельно.</p></div>
           <ul class="newsList"><li data-news="limitload-recipe-2026-12-14"><span class="newsMeta">14.12.2026 · обновление программы</span><a href="limitload/?lang=ru#raw-recipe"><b>«Предельная нагрузка» загружает композиции из справочника.</b></a> Выберите сорт на вкладке «Сырьё», чтобы перенести слои, граммаж, профиль гофры и показатели прочности в расчёт ящика.</li><li style="line-height:1.55" data-news="shared-materials-2026-12-13"><span class="newsMeta">13.12.2026 · обновление программ</span><a href="?lang=ru#raw-materials"><b>Единый справочник сырья</b></a><p>Теперь со справочником работают четыре программы PackTuning. Например, для марки Т24 можно сохранить несколько сортов с разным цветом наружного слоя, профилем гофры и ценой. Выбранный состав не придётся вводить заново при переходе от расчёта цены к проверке прочности ящика.</p>
 <p><b>Марки, сорта и расход.</b> Для картона из 2, 3, 5 или 7 слоёв укажите материал каждого слоя. Справочник проверит совместимость форматов рулонов и рассчитает граммаж и цену за м². При необходимости цену сорта можно задать вручную.</p>
 <p><b>Коэффициент гофрирования</b> можно рассчитать по шагу, высоте и форме гофра. Для профиля с коэффициентом 1,43 на 1 м² картона потребуется 1,43 м² бумаги на один гофрированный слой без учёта отходов.</p>
@@ -1156,7 +1156,7 @@ footer{
             </div>
             <p>One feed for product updates and project-wide news. Digest updated on 9 December 2026.</p>
           </div>
-          <div class="integrationNote"><p><b>PackTuning PRO project update.</b> Seven application links are now implemented. Job dimensions and parameters move without repeated manual entry, while the GOST Standards Guide serves as the shared source of standard boxes.</p></div>
+          <div class="integrationNote"><p><b>PackTuning integrations (1 January 2027).</b> The updated graph shows 31 documented connections and 3 JSON links with unspecified direction, including direct integrations, the GOST Standards Guide, the shared materials catalogue and the shared box-type database. The Navigator launcher is shown separately.</p></div>
           <ul class="newsList"><li data-news="limitload-recipe-2026-12-14"><span class="newsMeta">14 Dec 2026 · software update</span><a href="limitload/?lang=en#raw-recipe"><b>Ultimate Load imports board recipes.</b></a> Select a recipe on the Raw materials tab to load the layers, grammage, flute profile and strength data for a box strength calculation.</li><li style="line-height:1.55" data-news="shared-materials-2026-12-13"><span class="newsMeta">13 Dec 2026 · software update</span><a href="?lang=en#raw-materials"><b>Shared materials catalogue</b></a><p>Four PackTuning applications now share the catalogue. For example, you can save several T24 recipes with different outer liner colours, flute profiles and prices. Reuse a recipe when moving from box costing to strength checks.</p>
 <p><b>Grades, recipes and consumption.</b> Specify each layer of 2-, 3-, 5- or 7-layer board. The catalogue checks roll widths and calculates basis weight and price per m². You can also set a custom recipe price.</p>
 <p><b>Flute take-up</b> can be calculated from flute pitch, height and shape. With a factor of 1.43, each fluted layer requires 1.43 m² of medium per m² of board before waste.</p>
@@ -2933,10 +2933,11 @@ footer{
     ui.btnContactTop.textContent = TEXT[lang].btnContactTop;
     ui.catalogBanner.src = lang === EN ? "catalog-en.jpg" : "catalog-ru.jpg";
     ui.catalogBanner.alt = lang === EN ? "PackTuning Software catalog banner" : "Каталог программ PackTuning Software";
-    ui.integrationGraph.src = lang === EN ? "assets/integration/packtuning-pro-integration-en.jpg?v=20260823" : "assets/integration/packtuning-pro-integration-ru.png?v=20260823-2";
+    ui.integrationGraph.src = lang === EN ? "assets/integration/packtuning-integration-2027-01-01-en.svg" : "assets/integration/packtuning-integration-2027-01-01-ru.svg";
+    ui.integrationGraph.parentElement.href = ui.integrationGraph.src;
     ui.integrationGraph.alt = lang === EN
-      ? "PackTuning PRO integration graph with seven connections centered on the GOST Standards Guide"
-      : "Граф интеграций PackTuning PRO: семь связей с центральным Справочником ГОСТов";
+      ? "PackTuning integration graph: 31 documented connections and 3 JSON links with unspecified direction"
+      : "Граф интеграций PackTuning: 31 документированная связь и 3 JSON-связи с неуточнённым направлением";
     ui.productsTitle.textContent = TEXT[lang].productsTitle;
     ui.productsLead.textContent = TEXT[lang].productsLead;
     ui.languagesTitle.textContent = TEXT[lang].languagesTitle;
